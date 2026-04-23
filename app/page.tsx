@@ -30,8 +30,8 @@ export default function HomePage() {
       
       {/* Hero Section */}
       <section className="relative pt-24 pb-16 md:pt-32 md:pb-28 overflow-hidden min-h-[100dvh] md:min-h-[85vh] flex items-center">
-        {/* Video Background */}
-        <div className="absolute top-12 lg:top-16 inset-x-0 bottom-0 -z-20 bg-white">
+        {/* Video Background (Hidden on mobile) */}
+        <div className="hidden md:block absolute top-12 lg:top-16 inset-x-0 bottom-0 -z-20 bg-white">
           <video
             ref={videoRef}
             autoPlay
@@ -39,7 +39,7 @@ export default function HomePage() {
             loop
             playsInline
             suppressHydrationWarning
-            className="w-full h-full object-contain object-center lg:object-[75%_35%] scale-110 lg:scale-[1.15]"
+            className="w-full h-full object-contain md:object-center lg:object-[75%_35%] scale-110 lg:scale-[1.15]"
             // Usando o vídeo alojado no Supabase
             src="https://wqmyqftzqpnhwagiiesg.supabase.co/storage/v1/object/sign/video%20site%20aeugs/hero-video.mp4?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV84ZjliNWI0MC1hNjNhLTRkYWQtOGFjOC00NWMyMzcyMzFiZTAiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJ2aWRlbyBzaXRlIGFldWdzL2hlcm8tdmlkZW8ubXA0IiwiaWF0IjoxNzc1NDIwMDE3LCJleHAiOjY0ODQ3NDIwMDE3fQ.47jBX4onGEbIfnezgqg-R9303i3oj0E1uGsS_Qwas94"
           />
