@@ -1,0 +1,7 @@
+{
+  "name": "Portal Académico",
+  "description": "Plataforma oficial da vida académica. Inovação, liderança e apoio ao estudante.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
